@@ -1,1 +1,2 @@
 name = "Eldar"
+print(name)
